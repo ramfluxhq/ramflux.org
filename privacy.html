@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy — Ramflux</title>
+<meta name="description" content="Ramflux Privacy Policy — Sylvode LLC." />
+<meta name="theme-color" content="#b43a2f" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Space+Mono:wght@400;700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .policy { padding: 112px 0 84px; max-width: 760px; margin: 0 auto; }
+  .policy h1 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 12px; }
+  .policy h2 { font-size: 1.35rem; margin: 36px 0 10px; }
+  .policy p, .policy li { line-height: 1.72; opacity: .9; }
+  .policy ul { padding-left: 20px; margin: 8px 0 16px; }
+  .policy .meta { font-family: "Space Mono", monospace; font-size: .85rem; opacity: .68; margin-bottom: 32px; }
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 100 100"><path d="M 18 50 C 32 26,44 26,50 50 C 56 74,68 74,82 50" fill="none" stroke="var(--fg)" stroke-width="7" stroke-linecap="round"/><circle cx="18" cy="50" r="6.4" fill="var(--vermilion)"/><circle cx="82" cy="50" r="6.6" fill="none" stroke="var(--fg)" stroke-width="4"/></svg>
+    Ramflux
+  </a>
+  <nav class="navlinks">
+    <a href="index.html">Home</a>
+    <a href="https://github.com/ramfluxhq" target="_blank" rel="noopener">GitHub ↗</a>
+    <button class="tbtn" id="themeBtn" aria-label="toggle theme">◐</button>
+  </nav>
+</div></header>
+
+<main class="wrap policy">
+  <div class="eyebrow">sylvode llc · privacy policy</div>
+  <h1>Ramflux Privacy Policy</h1>
+  <div class="meta">Effective date: December 10, 2026 · Operator: Sylvode LLC</div>
+
+  <p>Ramflux is an open-source, end-to-end encrypted, self-hostable messaging client developed by <strong>Sylvode LLC</strong>. Our architecture is designed to minimize data collection: private keys, decrypted messages, contacts, and call media stay on your devices.</p>
+
+  <h2>1. Information We Do Not Collect</h2>
+  <ul>
+    <li>We do not collect phone numbers, government IDs, or mandatory email addresses to create a Ramflux account.</li>
+    <li>We do not include third-party advertising SDKs, behavioral analytics, or cross-app tracking.</li>
+    <li>Relay nodes and the optional central push service cannot read message text, attachments, voice/video call media, or contact lists — all message and call payloads are end-to-end encrypted before leaving your device.</li>
+  </ul>
+
+  <h2>2. Minimal Technical Data Processed for Delivery</h2>
+  <ul>
+    <li><strong>Encrypted Relays:</strong> When you connect to a Ramflux node (either self-hosted or a public node operated by Sylvode LLC), the node temporarily queues opaque, end-to-end encrypted envelopes until recipient devices fetch them, plus ephemeral connection metadata (such as IP address) required to route TLS/QUIC traffic.</li>
+    <li><strong>Push Wake Notifications (Optional):</strong> On iOS and Android, if you enable notifications, your device registers an Apple APNs or Google FCM push token with the push wake service so the OS can wake the app when new encrypted envelopes arrive. Push wakes carry opaque wake signals only — never message plaintext, sender names, or attachments.</li>
+    <li><strong>Optional Public Username Directory:</strong> If you choose to register a public username, the username and its cryptographic binding to your public identity and home node are published so others can look you up.</li>
+    <li><strong>Device Permissions:</strong> Camera, microphone, photo library save, and notification permissions are requested only when you actively use those features (such as scanning a QR code, placing a 1:1 voice/video call, or saving media).</li>
+  </ul>
+
+  <h2>3. Data Sharing &amp; Retention</h2>
+  <ul>
+    <li>We never sell, rent, or share user data with advertisers or data brokers.</li>
+    <li>Push wake tokens are transmitted only to Apple (APNs) or Google (FCM) to deliver background wakes, and are removed when you disable notifications, sign out, or remove your account.</li>
+    <li>Encrypted relay envelopes expire automatically after delivery or TTL expiration.</li>
+  </ul>
+
+  <h2>4. Your Controls &amp; Account Deletion</h2>
+  <ul>
+    <li>You can delete your local account, keys, and message history directly inside the Ramflux app at any time (<em>Settings → Account → Remove local account</em>).</li>
+    <li>You can revoke linked devices, release an optional username, or migrate to your own self-hosted Ramflux node at any time.</li>
+    <li>For any privacy or data deletion inquiry regarding services operated by Sylvode LLC, email <a href="mailto:info@sylvode.org">info@sylvode.org</a>.</li>
+  </ul>
+
+  <h2>5. Security &amp; Contact</h2>
+  <p>Operator: <strong>Sylvode LLC</strong><br>
+  General &amp; Privacy inquiries: <a href="mailto:info@sylvode.org">info@sylvode.org</a><br>
+  Security reports: <a href="mailto:soc@sylvode.org">soc@sylvode.org</a><br>
+  Website: <a href="https://ramflux.org">https://ramflux.org</a> · <a href="https://sylvode.org">https://sylvode.org</a></p>
+</main>
+
+<script>
+const root=document.documentElement, tb=document.getElementById('themeBtn');
+const saved=localStorage.getItem('rf-theme');
+if(saved) root.dataset.theme=saved;
+else if(matchMedia('(prefers-color-scheme:dark)').matches) root.dataset.theme='dark';
+tb.onclick=()=>{const n=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=n;localStorage.setItem('rf-theme',n)};
+</script>
+</body>
+</html>
