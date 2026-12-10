@@ -71,11 +71,11 @@ html.js .reveal.in{opacity:1;transform:none}
 .btn:hover{background:var(--vermilion);border-color:var(--vermilion);color:#fff;transform:translateY(-2px)}
 .btn.ghost{background:transparent;color:var(--fg)}
 .btn.ghost:hover{background:transparent;color:var(--vermilion);border-color:var(--vermilion)}
-.fluxwrap{position:absolute;right:-30px;top:44%;transform:translateY(-50%);width:min(44vw,540px);opacity:.9;pointer-events:none;z-index:1}
-@media(max-width:900px){.fluxwrap{position:relative;right:auto;top:auto;transform:none;width:260px;margin:40px 0 0;opacity:.85}.hero{min-height:auto;padding-top:120px}}
-.flux-path{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s ease forwards .3s}
+.fluxwrap{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(36vw,420px);opacity:.14;pointer-events:none;z-index:0}
+@media(max-width:900px){.fluxwrap{position:relative;right:auto;top:auto;transform:none;width:220px;margin:28px 0 0;opacity:.22}.hero{min-height:auto;padding-top:120px}}
+.flux-path{fill:none;stroke:var(--ink);stroke-width:20.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s ease forwards .15s}
 @keyframes draw{to{stroke-dashoffset:0}}
-.flux-flow{fill:none;stroke:var(--vermilion);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:14 220;opacity:.0;animation:flow 4s linear 2.6s infinite, fadein .8s ease 2.6s forwards}
+.flux-flow{fill:none;stroke:var(--vermilion);stroke-width:20.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:18 260;opacity:.0;animation:flow 4s linear 1.5s infinite, fadein .8s ease 1.5s forwards}
 @keyframes flow{to{stroke-dashoffset:-234}}
 @keyframes fadein{to{opacity:.85}}
 .seal{animation:pulse 3.4s ease-in-out 2.4s infinite}
