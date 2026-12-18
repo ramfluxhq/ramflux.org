@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramflux.org/sitemap.xml
+Sitemap: https://ramflux.org/docs/sitemap.xml

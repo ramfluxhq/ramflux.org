@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · Ramflux</title>
+<meta name="description" content="Ramflux 隐私政策。运营方：Sylvode LLC。">
+<link rel="canonical" href="https://ramflux.org/zh/privacy.html">
+<link rel="alternate" hreflang="en" href="https://ramflux.org/privacy.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://ramflux.org/privacy.html">
+<meta name="theme-color" content="#fcfbf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0c">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>
+try{var t=localStorage.getItem('rf-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}
+</script>
+<style>
+:root{color-scheme:dark;--page:#0d0d0c;--alt:#121211;--text:#ebebeb;--text2:#9e9e9e;--line:#262626;--strong:#3a3a3a}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--page:#fcfbf9;--alt:#f5f4f1;--text:#161616;--text2:#585858;--line:#e6e6e6;--strong:#d4d4d4}}
+:root[data-theme="light"]{color-scheme:light;--page:#fcfbf9;--alt:#f5f4f1;--text:#161616;--text2:#585858;--line:#e6e6e6;--strong:#d4d4d4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:400 1.0625rem/1.8 system-ui,-apple-system,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--strong);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--text)}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em;text-decoration:none}
+.brand img{display:block;border-radius:7px}
+nav{display:flex;gap:20px;font-size:.9375rem}
+nav a{text-decoration:none;color:var(--text2)}
+nav a:hover{color:var(--text)}
+main{padding:64px 0 72px}
+.eyebrow{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);margin:0 0 16px}
+h1{font-size:clamp(2rem,5vw,2.75rem);font-weight:650;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.meta{color:var(--text2);font-size:.9375rem;margin:0 0 20px}
+.note{color:var(--text2);font-size:.9375rem;margin:0 0 36px}
+h2{font-size:1.25rem;font-weight:600;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+ul{padding-left:20px;margin:8px 0 16px}
+li{margin:6px 0}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.9em}
+footer{border-top:1px solid var(--line);background:var(--alt);color:var(--text2);font-size:.875rem;padding:28px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/assets/logo-mark.svg" width="28" height="28" alt=""><span>Ramflux</span></a>
+  <nav aria-label="主导航"><a href="/zh/">首页</a><a href="/docs/zh/privacy.html">文档</a><a href="/privacy.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+
+<main class="wrap">
+  <p class="eyebrow">Sylvode LLC · 隐私政策</p>
+  <h1>Ramflux 隐私政策</h1>
+  <p class="meta">生效日期：2026 年 12 月 10 日 · 最后更新：2026 年 12 月 18 日 · 运营方：Sylvode LLC</p>
+  <p class="note">本页是<a href="/privacy.html">英文版隐私政策</a>的中文译本，两者如有出入，以英文版为准。</p>
+
+  <p>Ramflux 是由 <strong>Sylvode LLC</strong> 开发的开源、端到端加密、可自托管的消息软件。它的设计是尽量少收集数据：你的私钥、解密后的消息、联系人和通话媒体都留在你的设备上。本政策适用于 Ramflux 应用，以及 Sylvode LLC 为这些应用运营的服务。由其他人运营的节点，由该节点的运营者负责。</p>
+
+  <h2>1. 我们不收集的信息</h2>
+  <ul>
+    <li>创建 Ramflux 账户不需要手机号、身份证件或邮箱地址。</li>
+    <li>应用不包含广告 SDK、行为统计或跨应用追踪，不发送崩溃报告，也不检查更新。</li>
+    <li>节点和推送唤醒服务读不到消息文字、附件、语音或视频通话媒体，也读不到联系人列表。消息和通话在离开你的设备之前就已端到端加密。</li>
+  </ul>
+
+  <h2>2. 为投递而处理的技术数据</h2>
+  <ul>
+    <li><strong>节点。</strong>应用内置一个可选的官方节点 <code>node.ramflux.org</code>，由 Sylvode LLC 运营；你也可以改用自托管节点。节点会把端到端加密的信封排队，直到你联系人的设备取走。为了投递，节点会处理账户与设备标识、投递目标、时间、大小，以及 IP 地址等连接数据。它还保存你身份的公开部分：已签名的设备列表、公钥和吊销记录。</li>
+    <li><strong>推送唤醒通知（可选）。</strong>在 iOS 和 Android 上，如果你打开通知，设备会登记一个 Apple（APNs）或 Google（FCM）推送令牌，以便有新的加密信封时唤醒应用。唤醒只携带一个不透明的信号，从不包含消息文字、发送者名字或附件。</li>
+    <li><strong>用户名目录（可选）。</strong>如果你注册公开用户名，用户名及其与你公开身份和归属节点的密码学绑定会发布到目录中（默认是 Sylvode LLC 运营的 <code>central.ramflux.org</code>），方便别人找到你。</li>
+    <li><strong>设备权限。</strong>相机、麦克风、相册和通知权限只在你使用相应功能时才会申请，例如扫描二维码、发起一对一语音或视频通话、保存媒体。</li>
+  </ul>
+
+  <h2>3. 共享与保留</h2>
+  <ul>
+    <li>我们不会向广告商或数据经纪商出售、出租或共享用户数据。</li>
+    <li>推送令牌只会交给 Apple（APNs）或 Google（FCM），用于发送唤醒。关闭通知会清除这次登记。</li>
+    <li>排队中的加密信封在投递之后或保留期结束时过期。</li>
+  </ul>
+
+  <h2>4. 你的控制权与账户删除</h2>
+  <ul>
+    <li>你随时可以在 Ramflux 应用内，把账户、密钥和消息记录从某台设备上移除。</li>
+    <li>你可以吊销已关联的设备、释放用户名。把账户迁移到另一个节点（包括你自己托管的节点）目前还不能使用。</li>
+    <li>应用目前还没有自助方式，把账户及其公开记录从节点上删除。这项功能计划在应用上架应用商店之前完成。在此之前，如需从 Sylvode LLC 运营的服务中删除账户，或有其他隐私方面的请求，请发邮件到 <a href="mailto:info@sylvode.org">info@sylvode.org</a>。</li>
+  </ul>
+
+  <h2>5. 联系方式</h2>
+  <p>运营方：<strong>Sylvode LLC</strong><br>
+  一般与隐私问题：<a href="mailto:info@sylvode.org">info@sylvode.org</a><br>
+  安全报告：<a href="mailto:soc@sylvode.org">soc@sylvode.org</a><br>
+  网站：<a href="https://ramflux.org/zh/">ramflux.org</a> · <a href="https://sylvode.org">sylvode.org</a></p>
+  <p>Ramflux 各部分分别处理哪些数据，技术说明见<a href="/docs/zh/privacy.html">文档</a>。</p>
+</main>
+
+<footer><div class="wrap">© 2026 Sylvode LLC。Ramflux 名称与标志是 Sylvode LLC 的商标。</div></footer>
+</body>
+</html>
