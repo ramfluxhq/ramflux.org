@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 · Ramflux</title>
-<meta name="description" content="Ramflux 隐私政策。运营方：Sylvode LLC。">
+<meta name="description" content="Ramflux 隐私政策：端到端加密、EU GDPR、UK GDPR、CCPA/CPRA、处理合法性依据、跨境传输、数据保留与用户权利。运营方：Sylvode LLC。">
 <link rel="canonical" href="https://ramflux.org/zh/privacy.html">
 <link rel="alternate" hreflang="en" href="https://ramflux.org/privacy.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/privacy.html">
@@ -23,77 +23,170 @@ try{var t=localStorage.getItem('rf-theme');if(t==='light'||t==='dark')document.d
 body{margin:0;background:var(--page);color:var(--text);font:400 1.0625rem/1.8 system-ui,-apple-system,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:underline;text-decoration-color:var(--strong);text-underline-offset:3px}
 a:hover{text-decoration-color:var(--text)}
-.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
 header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 16px;min-height:64px;padding-top:10px;padding-bottom:10px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em;text-decoration:none}
 .brand img{display:block;border-radius:7px}
-nav{display:flex;gap:20px;font-size:.9375rem}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.9375rem}
 nav a{text-decoration:none;color:var(--text2)}
-nav a:hover{color:var(--text)}
-main{padding:64px 0 72px}
+nav a:hover,nav a[aria-current="page"]{color:var(--text)}
+main{padding:56px 0 72px}
 .eyebrow{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);margin:0 0 16px}
 h1{font-size:clamp(2rem,5vw,2.75rem);font-weight:650;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
-.meta{color:var(--text2);font-size:.9375rem;margin:0 0 20px}
-.note{color:var(--text2);font-size:.9375rem;margin:0 0 36px}
-h2{font-size:1.25rem;font-weight:600;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.meta{color:var(--text2);font-size:.9375rem;margin:0 0 14px}
+.note{color:var(--text2);font-size:.9375rem;margin:0 0 32px}
+h2{font-size:1.25rem;font-weight:600;margin:40px 0 12px;padding-top:28px;border-top:1px solid var(--line)}
+p{margin:0 0 14px}
 ul{padding-left:20px;margin:8px 0 16px}
 li{margin:6px 0}
-code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.9em}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.88em}
+.callout{background:var(--alt);border:1px solid var(--line);border-left:3px solid var(--strong);border-radius:6px;padding:16px 18px;margin:20px 0 24px;font-size:.95rem}
+.callout p:last-child{margin-bottom:0}
+.table-wrap{overflow-x:auto;margin:16px 0 20px}
+table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.06em;color:var(--text2);background:var(--alt);border-top:1px solid var(--line)}
 footer{border-top:1px solid var(--line);background:var(--alt);color:var(--text2);font-size:.875rem;padding:28px 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}
+.foot-links a{text-decoration:none;color:var(--text2)}
+.foot-links a:hover{color:var(--text);text-decoration:underline}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="/zh/"><img src="/assets/logo-mark.svg" width="28" height="28" alt=""><span>Ramflux</span></a>
-  <nav aria-label="主导航"><a href="/zh/">首页</a><a href="/docs/zh/privacy.html">文档</a><a href="/privacy.html" lang="en" hreflang="en">English</a></nav>
+  <nav aria-label="主导航">
+    <a href="/zh/">首页</a>
+    <a href="/docs/zh/privacy.html">文档</a>
+    <a href="/zh/privacy.html" aria-current="page">隐私</a>
+    <a href="/zh/terms.html">条款</a>
+    <a href="/zh/account-deletion.html">账户删除</a>
+    <a href="/zh/support.html">支持</a>
+    <a href="/privacy.html" lang="en" hreflang="en">English</a>
+  </nav>
 </div></header>
 
 <main class="wrap">
   <p class="eyebrow">Sylvode LLC · 隐私政策</p>
   <h1>Ramflux 隐私政策</h1>
-  <p class="meta">生效日期：2026 年 12 月 10 日 · 最后更新：2026 年 12 月 18 日 · 运营方：Sylvode LLC</p>
-  <p class="note">本页是<a href="/privacy.html">英文版隐私政策</a>的中文译本，两者如有出入，以英文版为准。</p>
+  <p class="meta">生效日期：2026 年 12 月 10 日 · 最后更新：2026 年 12 月 19 日 · 运营方：Sylvode LLC</p>
+  <p class="note">本页是<a href="/privacy.html">英文版隐私政策</a>的中文译本；两者如有出入，以英文版为准。</p>
 
-  <p>Ramflux 是由 <strong>Sylvode LLC</strong> 开发的开源、端到端加密、可自托管的消息软件。它的设计是尽量少收集数据：你的私钥、解密后的消息、联系人和通话媒体都留在你的设备上。本政策适用于 Ramflux 应用，以及 Sylvode LLC 为这些应用运营的服务。由其他人运营的节点，由该节点的运营者负责。</p>
+  <p>Ramflux 是由 <strong>Sylvode LLC</strong> 开发的开源、端到端加密、可自托管的消息软件。其设计坚持最小化收集与零知识内容投递：你的私钥、解密后的消息、联系人和通话媒体都留在你的设备上。</p>
 
-  <h2>1. 我们不收集的信息</h2>
+  <h2>1. 数据控制者与适用范围</h2>
+  <p>根据欧盟《通用数据保护条例》（GDPR 第 13(1)(a)-(b) 条）、英国 UK GDPR 及其他适用隐私法规，官方 Ramflux 应用及 Sylvode 运营的服务（<code>ramflux.org</code>、<code>node.ramflux.org</code>、<code>central.ramflux.org</code>）的数据控制者为：</p>
   <ul>
-    <li>创建 Ramflux 账户不需要手机号、身份证件或邮箱地址。</li>
-    <li>应用不包含广告 SDK、行为统计或跨应用追踪，不发送崩溃报告，也不检查更新。</li>
-    <li>节点和推送唤醒服务读不到消息文字、附件、语音或视频通话媒体，也读不到联系人列表。消息和通话在离开你的设备之前就已端到端加密。</li>
+    <li><strong>数据控制者：</strong>Sylvode LLC</li>
+    <li><strong>隐私、GDPR 与欧盟 DSA 联系邮箱：</strong><a href="mailto:info@sylvode.org">info@sylvode.org</a></li>
+    <li><strong>安全与漏洞报告邮箱：</strong><a href="mailto:soc@sylvode.org">soc@sylvode.org</a></li>
+  </ul>
+  <p><strong>自托管与第三方节点边界。</strong>你可以连接到任何自托管或第三方 Ramflux 节点，而不必使用 Sylvode LLC 运营的官方节点。当你连接到由他人运营的节点时，该节点的运营者（而非 Sylvode LLC）是该节点所处理中继、路由及目录数据的独立数据控制者。</p>
+
+  <h2>2. 最低年龄要求</h2>
+  <p>Ramflux 不面向儿童。使用 Ramflux 及 Sylvode 运营的服务，你在欧洲经济区（EEA）或英国必须年满 <strong>16 周岁</strong>（若所在欧盟成员国规定的数字同意年龄更低，则以该年龄为准，但绝不低于 13 周岁）；在其他地区（包括美国 COPPA 适用范围）必须年满 <strong>13 周岁</strong>。我们不会明知而收集低于上述年龄儿童的个人数据。</p>
+
+  <h2>3. 我们不收集的信息与零画像承诺</h2>
+  <ul>
+    <li><strong>无需个人身份标识注册。</strong>创建 Ramflux 账户不需要手机号、邮箱地址、真实姓名或身份证件。</li>
+    <li><strong>无广告、无行为分析、无自动化画像。</strong>Ramflux 应用不包含任何广告 SDK、行为统计或跨应用追踪，不发送崩溃报告，也不自动联网检查更新；我们不进行具有法律或类似重大影响的自动化决策或用户画像（GDPR 第 22 条）。</li>
+    <li><strong>不出售或共享个人数据。</strong>Sylvode LLC 不会向广告商或数据经纪商出售、出租或共享用户数据（亦满足加州 CCPA/CPRA 要求）。</li>
+    <li><strong>无法访问消息与通话内容。</strong>节点和推送唤醒服务读不到消息文字、附件、语音或视频通话媒体，也读不到联系人列表。消息、文件和通话在离开你的设备之前就已完成端到端加密。</li>
   </ul>
 
-  <h2>2. 为投递而处理的技术数据</h2>
+  <h2>4. 处理的技术数据与合法性依据（GDPR 第 6(1) 条）</h2>
+  <p>当你使用 Sylvode LLC 运营的服务时，系统仅在以下合法性依据下处理提供服务所必需的最少技术数据：</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>处理活动与技术数据</th>
+          <th>处理目的</th>
+          <th>GDPR 合法性依据</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>端到端加密消息中继与连接元数据</strong><br>临时 IP/TLS 路由元数据、短暂排队的不透明加密信封、时间与大小元数据，以及公开身份记录（已签名设备列表、公钥、吊销记录）。</td>
+          <td>通过 <code>node.ramflux.org</code> 在设备间路由并投递端到端加密的消息与通话。</td>
+          <td><strong>履行合同所必需</strong>（第 6(1)(b) 条）——投递你所请求的消息与通话的严格必要条件。</td>
+        </tr>
+        <tr>
+          <td><strong>可选推送唤醒通知</strong><br>iOS 与 Android 上的 Apple（APNs）或 Google（FCM）封装推送路由令牌。</td>
+          <td>在有新加密信封到达时唤醒移动应用。中央推送服务绝不接收消息明文、发送者姓名或账户标识。完全由用户主动开启（受系统通知权限门控），绝不与注册账户捆绑，可随时通过关闭通知、解绑设备或删除账户撤回。</td>
+          <td><strong>明确同意</strong>（第 6(1)(a) 条）。</td>
+        </tr>
+        <tr>
+          <td><strong>可选公开用户名目录</strong><br>你选择的公开用户名，及其与公开身份和归属节点在 <code>central.ramflux.org</code> 上的密码学绑定。</td>
+          <td>方便他人通过用户名查找到你。完全可选；你可以不注册用户名直接使用 Ramflux，也可以随时释放已注册的用户名。</td>
+          <td><strong>履行合同与明确同意</strong>（第 6(1)(b) 条与第 6(1)(a) 条）。</td>
+        </tr>
+        <tr>
+          <td><strong>删号后的防复活密码学墓碑与 30 天用户名冷静期</strong><br>匿名密码学墓碑哈希（<code>account_anchor</code>，不含任何明文个人资料或 PII）以及已删用户名默认 30 天保留锁。</td>
+          <td>防止已删除身份锚点被恶意复活重新注册，并防止删号后用户名被立即冒充或用于钓鱼攻击。</td>
+          <td><strong>合法利益</strong>（第 6(1)(f) 条）——在零明文 PII 前提下保障身份安全与防滥用。</td>
+        </tr>
+        <tr>
+          <td><strong>删号后的 24 小时推送路由清除围栏</strong><br>持续 24 小时的临时匿名路由围栏。</td>
+          <td>防止在途延迟请求向已删除账户发出幽灵推送唤醒通知。</td>
+          <td><strong>合法利益与履行合同</strong>（第 6(1)(f) 条与第 6(1)(b) 条）。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
   <ul>
-    <li><strong>节点。</strong>应用内置一个可选的官方节点 <code>node.ramflux.org</code>，由 Sylvode LLC 运营；你也可以改用自托管节点。节点会把端到端加密的信封排队，直到你联系人的设备取走。为了投递，节点会处理账户与设备标识、投递目标、时间、大小，以及 IP 地址等连接数据。它还保存你身份的公开部分：已签名的设备列表、公钥和吊销记录。</li>
-    <li><strong>推送唤醒通知（可选）。</strong>在 iOS 和 Android 上，如果你打开通知，设备会登记一个 Apple（APNs）或 Google（FCM）推送令牌，以便有新的加密信封时唤醒应用。唤醒只携带一个不透明的信号，从不包含消息文字、发送者名字或附件。</li>
-    <li><strong>用户名目录（可选）。</strong>如果你注册公开用户名，用户名及其与你公开身份和归属节点的密码学绑定会发布到目录中（默认是 Sylvode LLC 运营的 <code>central.ramflux.org</code>），方便别人找到你。</li>
-    <li><strong>设备权限。</strong>相机、麦克风、相册和通知权限只在你使用相应功能时才会申请，例如扫描二维码、发起一对一语音或视频通话、保存媒体。</li>
+    <li><strong>设备权限。</strong>相机、麦克风、相册和通知权限只在你实际触发相关功能（例如扫描二维码、发起一对一语音或视频通话、保存媒体或开启推送唤醒）时才会申请。</li>
+    <li><strong>第三方传输。</strong>仅在你开启移动端通知时，推送唤醒令牌会发送给 Apple（APNs）或 Google（FCM）。关闭通知、解绑设备或删除账户会立即清除该登记。</li>
+    <li><strong>本网站。</strong><code>ramflux.org</code> 页面不加载任何第三方脚本、字体、追踪器或统计分析；外观主题、语言偏好与本地文档搜索状态仅保存在你的浏览器本地存储中。</li>
   </ul>
 
-  <h2>3. 共享与保留</h2>
+  <h2>5. 国际数据传输（GDPR 第五章）</h2>
+  <p>Sylvode LLC 运营的公共基础设施（包括 <code>node.ramflux.org</code> 与 <code>central.ramflux.org</code>）可能位于欧洲经济区（EEA）或英国以外的地区（例如美国或英国）。所有消息和媒体均在离开你的设备前完成端到端加密，服务端仅处理极少量的投递元数据，跨境传输依据 GDPR 第五章采取适当的合同与技术保障措施。如你有严格的本地数据驻留需求，可将 Ramflux 连接到位于你所在司法辖区的自托管节点。</p>
+
+  <h2>6. 数据保留与账户删除（GDPR 第 5(1)(e) 条、第 17 条）</h2>
   <ul>
-    <li>我们不会向广告商或数据经纪商出售、出租或共享用户数据。</li>
-    <li>推送令牌只会交给 Apple（APNs）或 Google（FCM），用于发送唤醒。关闭通知会清除这次登记。</li>
-    <li>排队中的加密信封在投递之后或保留期结束时过期。</li>
+    <li><strong>排队中的加密信封</strong>在成功投递或短暂 TTL 过期后自动删除。</li>
+    <li><strong>推送唤醒令牌</strong>在你关闭通知、解绑设备或删除账户时立即清除（并由 24 小时匿名路由围栏阻断延迟唤醒）。</li>
+    <li><strong>本地设备数据</strong>（加密 SQLCipher 数据库、密钥、消息记录）随时可在应用内从该设备移除。</li>
+    <li><strong>永久账户删除。</strong>关于仅限移动端的自助永久删号流程、桌面端/网页端解绑边界、立即清除的数据清单及极少量非 PII 安全防护记录，请查阅<a href="/zh/account-deletion.html">账户删除指南</a>。</li>
   </ul>
 
-  <h2>4. 你的控制权与账户删除</h2>
-  <ul>
-    <li>你随时可以在 Ramflux 应用内，把账户、密钥和消息记录从某台设备上移除。</li>
-    <li>你可以吊销已关联的设备、释放用户名。把账户迁移到另一个节点（包括你自己托管的节点）目前还不能使用。</li>
-    <li>应用目前还没有自助方式，把账户及其公开记录从节点上删除。这项功能计划在应用上架应用商店之前完成。在此之前，如需从 Sylvode LLC 运营的服务中删除账户，或有其他隐私方面的请求，请发邮件到 <a href="mailto:info@sylvode.org">info@sylvode.org</a>。</li>
-  </ul>
+  <div class="callout">
+    <p><strong>生产上线说明：</strong>移动端应用内自助永久删号已在预发布 iOS/Android 客户端及开发分支节点/目录服务中完成实现，计划随移动应用公开上线同步启用至 Sylvode LLC 生产服务。在生产环境正式启用之前——以及作为你无法访问移动设备时的长期兜底渠道——如需从 Sylvode 运营的服务删除账户，请发邮件至 <a href="mailto:info@sylvode.org">info@sylvode.org</a>。</p>
+  </div>
 
-  <h2>5. 联系方式</h2>
+  <h2>7. 你的隐私权利（GDPR、UK GDPR 及全球隐私法规）</h2>
+  <p>根据你所在地区的适用法律（包括 GDPR 第 15–22 条、UK GDPR 及美国各州或其他司法辖区隐私法），你享有以下权利：</p>
+  <ul>
+    <li><strong>访问权与更正权</strong>：了解并更正我们持有的与你相关的个人数据；</li>
+    <li><strong>删除权</strong>（“被遗忘权”）；</li>
+    <li><strong>限制处理权与反对权</strong>：对基于合法利益的数据处理提出异议或要求限制；</li>
+    <li><strong>数据可携带权</strong>：可直接通过 Ramflux 客户端导出本地加密备份；</li>
+    <li><strong>随时撤回同意权</strong>（例如关闭推送通知或释放公开用户名），不影响撤回前基于同意进行的合法处理；</li>
+    <li><strong>向监管机构投诉的权利</strong>：你有权向你所在欧盟/EEA 成员国的惯常居住地、工作地或涉嫌侵权地的数据保护监管机构（或英国 ICO）提出投诉。</li>
+  </ul>
+  <p><strong>零知识验证说明。</strong>由于 Sylvode LLC 不收集姓名、邮箱或手机号，也无法解密用户消息内容，生产环境上线后，账户级删除通过在移动应用内进行密码学签权完成；发送至 <a href="mailto:info@sylvode.org">info@sylvode.org</a> 的请求将在 Sylvode 运营服务可核实的范围内予以处理。第三方或自托管节点上的数据请直接联系相应节点运营者。</p>
+
+  <h2>8. 联系方式与相关文档</h2>
   <p>运营方：<strong>Sylvode LLC</strong><br>
-  一般与隐私问题：<a href="mailto:info@sylvode.org">info@sylvode.org</a><br>
-  安全报告：<a href="mailto:soc@sylvode.org">soc@sylvode.org</a><br>
-  网站：<a href="https://ramflux.org/zh/">ramflux.org</a> · <a href="https://sylvode.org">sylvode.org</a></p>
-  <p>Ramflux 各部分分别处理哪些数据，技术说明见<a href="/docs/zh/privacy.html">文档</a>。</p>
+  隐私、GDPR、欧盟 DSA 与一般咨询：<a href="mailto:info@sylvode.org">info@sylvode.org</a><br>
+  安全与漏洞报告：<a href="mailto:soc@sylvode.org">soc@sylvode.org</a><br>
+  相关页面：<a href="/zh/account-deletion.html">账户删除指南</a> · <a href="/zh/terms.html">使用条款</a> · <a href="/zh/support.html">支持中心</a> · <a href="/docs/zh/privacy.html">隐私技术文档</a></p>
 </main>
 
-<footer><div class="wrap">© 2026 Sylvode LLC。Ramflux 名称与标志是 Sylvode LLC 的商标。</div></footer>
+<footer><div class="wrap">
+  <div>© 2026 Sylvode LLC。Ramflux 名称与标志是 Sylvode LLC 的商标。</div>
+  <div class="foot-links">
+    <a href="/zh/">首页</a>
+    <a href="/zh/privacy.html">隐私</a>
+    <a href="/zh/terms.html">条款</a>
+    <a href="/zh/account-deletion.html">账户删除</a>
+    <a href="/zh/support.html">支持</a>
+    <a href="/docs/zh/privacy.html">文档</a>
+  </div>
+</div></footer>
 </body>
 </html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Ramflux</title>
+<meta name="description" content="Official Ramflux Support: getting started, device linking, backup and recovery, account deletion, legal policies, GitHub issue tracker, and vulnerability reporting. Operator: Sylvode LLC.">
+<link rel="canonical" href="https://ramflux.org/support.html">
+<link rel="alternate" hreflang="en" href="https://ramflux.org/support.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/support.html">
+<link rel="alternate" hreflang="x-default" href="https://ramflux.org/support.html">
+<meta name="theme-color" content="#fcfbf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0c">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>
+try{var t=localStorage.getItem('rf-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}
+</script>
+<style>
+:root{color-scheme:dark;--page:#0d0d0c;--alt:#121211;--text:#ebebeb;--text2:#9e9e9e;--line:#262626;--strong:#3a3a3a}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--page:#fcfbf9;--alt:#f5f4f1;--text:#161616;--text2:#585858;--line:#e6e6e6;--strong:#d4d4d4}}
+:root[data-theme="light"]{color-scheme:light;--page:#fcfbf9;--alt:#f5f4f1;--text:#161616;--text2:#585858;--line:#e6e6e6;--strong:#d4d4d4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:400 1.0625rem/1.7 system-ui,-apple-system,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--strong);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--text)}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 16px;min-height:64px;padding-top:10px;padding-bottom:10px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em;text-decoration:none}
+.brand img{display:block;border-radius:7px}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.9375rem}
+nav a{text-decoration:none;color:var(--text2)}
+nav a:hover,nav a[aria-current="page"]{color:var(--text)}
+main{padding:56px 0 72px}
+.eyebrow{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);margin:0 0 16px}
+h1{font-size:clamp(2rem,5vw,2.75rem);font-weight:650;line-height:1.08;letter-spacing:-.03em;margin:0 0 12px}
+.meta{color:var(--text2);font-size:.9375rem;margin:0 0 32px}
+h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:40px 0 12px;padding-top:28px;border-top:1px solid var(--line)}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:8px 0 16px}
+li{margin:6px 0}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.88em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0 24px}
+.card{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--alt);text-decoration:none}
+.card:hover{border-color:var(--strong)}
+.card strong{display:block;font-size:1rem;margin-bottom:4px;color:var(--text)}
+.card span{display:block;font-size:.9rem;color:var(--text2);line-height:1.5}
+footer{border-top:1px solid var(--line);background:var(--alt);color:var(--text2);font-size:.875rem;padding:28px 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}
+.foot-links a{text-decoration:none;color:var(--text2)}
+.foot-links a:hover{color:var(--text);text-decoration:underline}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/logo-mark.svg" width="28" height="28" alt=""><span>Ramflux</span></a>
+  <nav aria-label="Primary">
+    <a href="/">Home</a>
+    <a href="/docs/">Docs</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/account-deletion.html">Account Deletion</a>
+    <a href="/support.html" aria-current="page">Support</a>
+    <a href="/zh/support.html" lang="zh-CN" hreflang="zh-Hans">中文</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <p class="eyebrow">Sylvode LLC · support</p>
+  <h1>Ramflux Support</h1>
+  <p class="meta">Operator: Sylvode LLC · Supported languages: English &amp; Chinese</p>
+
+  <p>Documentation, account guides, bug reporting, and direct contact channels for Ramflux on iOS, Android, macOS, Windows, Linux, and self-hosted nodes.</p>
+
+  <h2>1. Guides and common topics</h2>
+  <div class="grid">
+    <a class="card" href="/docs/guide/getting-started.html">
+      <strong>Getting Started</strong>
+      <span>First run, creating an account, pinning a home node, and sending your first message.</span>
+    </a>
+    <a class="card" href="/docs/concepts/identity-and-devices.html">
+      <strong>Device Linking &amp; Identity</strong>
+      <span>Primary mobile device, pairing secondary devices, safety numbers, and revoking devices.</span>
+    </a>
+    <a class="card" href="/docs/concepts/local-first-storage.html">
+      <strong>Backup &amp; Recovery</strong>
+      <span>Encrypted local storage, exporting encrypted backups, and restoring with your 24-word recovery phrase.</span>
+    </a>
+    <a class="card" href="/account-deletion.html">
+      <strong>Account Deletion</strong>
+      <span>Mobile-only permanent deletion steps, desktop unlink boundaries, and data erased vs. retained.</span>
+    </a>
+    <a class="card" href="/docs/guide/self-hosting.html">
+      <strong>Self-Hosting a Node</strong>
+      <span>Run your own Ramflux node, custody rotation, and federation setup.</span>
+    </a>
+    <a class="card" href="/docs/clients/index.html">
+      <strong>Clients &amp; Platforms</strong>
+      <span>Status and design of iOS, Android, desktop, CLI, and TUI clients.</span>
+    </a>
+  </div>
+
+  <h2>2. Policies and legal</h2>
+  <ul>
+    <li><a href="/privacy.html">Privacy Policy</a> — data controller, zero-knowledge boundaries, GDPR/UK GDPR lawful bases, international transfers, and your rights.</li>
+    <li><a href="/terms.html">Terms of Use &amp; Community Safety</a> — acceptable use, zero-tolerance UGC policy, user blocking/moderation controls, and EU DSA notice-and-action channel.</li>
+    <li><a href="/account-deletion.html">Account Deletion Guide</a> — Apple App Store &amp; Google Play deletion guide and email fallback.</li>
+  </ul>
+
+  <h2>3. Contact support &amp; issue tracking</h2>
+  <ul>
+    <li><strong>General, Account, Privacy &amp; EU DSA Support:</strong> <a href="mailto:info@sylvode.org">info@sylvode.org</a> (English and Chinese).</li>
+    <li><strong>Open-Source Bug Reports &amp; Repositories:</strong> <a href="https://github.com/ramfluxhq" rel="noopener">github.com/ramfluxhq</a> (core issue tracker: <a href="https://github.com/ramfluxhq/ramflux/issues" rel="noopener">ramflux/issues</a>).</li>
+  </ul>
+  <p><strong>Note on lost recovery phrases:</strong> Ramflux is end-to-end encrypted and stores private keys only on your devices. Sylvode LLC cannot reset passwords, decrypt chats, or recover an account if both your devices and 24-word recovery phrase are lost.</p>
+
+  <h2 id="security">4. Security &amp; vulnerability reporting</h2>
+  <p><strong>Do not open a public GitHub issue for a security vulnerability.</strong> Report security problems privately through either channel below:</p>
+  <ul>
+    <li><strong>GitHub Security Advisories (preferred):</strong> <a href="https://github.com/ramfluxhq/ramflux/security/advisories/new" rel="noopener">Report a vulnerability on GitHub</a>.</li>
+    <li><strong>Security Email:</strong> <a href="mailto:soc@sylvode.org">soc@sylvode.org</a>.</li>
+    <li><strong>RFC 9116 Security Contact:</strong> <a href="/.well-known/security.txt">/.well-known/security.txt</a>.</li>
+    <li><strong>Full Disclosure Policy:</strong> <a href="/docs/security/index.html">Reporting a vulnerability</a> (acknowledgement target within 72 hours).</li>
+  </ul>
+</main>
+
+<footer><div class="wrap">
+  <div>© 2026 Sylvode LLC. Ramflux name and logo are trademarks of Sylvode LLC.</div>
+  <div class="foot-links">
+    <a href="/">Home</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/account-deletion.html">Account Deletion</a>
+    <a href="/support.html">Support</a>
+    <a href="/docs/">Docs</a>
+  </div>
+</div></footer>
+</body>
+</html>

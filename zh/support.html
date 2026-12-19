@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持中心 · Ramflux</title>
+<meta name="description" content="Ramflux 官方支持中心：快速上手、设备关联、备份与恢复、账户删除、隐私与条款、GitHub 问题反馈与安全漏洞报告。运营方：Sylvode LLC。">
+<link rel="canonical" href="https://ramflux.org/zh/support.html">
+<link rel="alternate" hreflang="en" href="https://ramflux.org/support.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/support.html">
+<link rel="alternate" hreflang="x-default" href="https://ramflux.org/support.html">
+<meta name="theme-color" content="#fcfbf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0c">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>
+try{var t=localStorage.getItem('rf-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}
+</script>
+<style>
+:root{color-scheme:dark;--page:#0d0d0c;--alt:#121211;--text:#ebebeb;--text2:#9e9e9e;--line:#262626;--strong:#3a3a3a}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--page:#fcfbf9;--alt:#f5f4f1;--text:#161616;--text2:#585858;--line:#e6e6e6;--strong:#d4d4d4}}
+:root[data-theme="light"]{color-scheme:light;--page:#fcfbf9;--alt:#f5f4f1;--text:#161616;--text2:#585858;--line:#e6e6e6;--strong:#d4d4d4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text);font:400 1.0625rem/1.8 system-ui,-apple-system,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--strong);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--text)}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 16px;min-height:64px;padding-top:10px;padding-bottom:10px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em;text-decoration:none}
+.brand img{display:block;border-radius:7px}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.9375rem}
+nav a{text-decoration:none;color:var(--text2)}
+nav a:hover,nav a[aria-current="page"]{color:var(--text)}
+main{padding:56px 0 72px}
+.eyebrow{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);margin:0 0 16px}
+h1{font-size:clamp(2rem,5vw,2.75rem);font-weight:650;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.meta{color:var(--text2);font-size:.9375rem;margin:0 0 32px}
+h2{font-size:1.25rem;font-weight:600;margin:40px 0 12px;padding-top:28px;border-top:1px solid var(--line)}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:8px 0 16px}
+li{margin:6px 0}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.88em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0 24px}
+.card{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--alt);text-decoration:none}
+.card:hover{border-color:var(--strong)}
+.card strong{display:block;font-size:1rem;margin-bottom:4px;color:var(--text)}
+.card span{display:block;font-size:.9rem;color:var(--text2);line-height:1.55}
+footer{border-top:1px solid var(--line);background:var(--alt);color:var(--text2);font-size:.875rem;padding:28px 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}
+.foot-links a{text-decoration:none;color:var(--text2)}
+.foot-links a:hover{color:var(--text);text-decoration:underline}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/zh/"><img src="/assets/logo-mark.svg" width="28" height="28" alt=""><span>Ramflux</span></a>
+  <nav aria-label="主导航">
+    <a href="/zh/">首页</a>
+    <a href="/docs/zh/">文档</a>
+    <a href="/zh/privacy.html">隐私</a>
+    <a href="/zh/terms.html">条款</a>
+    <a href="/zh/account-deletion.html">账户删除</a>
+    <a href="/zh/support.html" aria-current="page">支持</a>
+    <a href="/support.html" lang="en" hreflang="en">English</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <p class="eyebrow">Sylvode LLC · 支持中心</p>
+  <h1>Ramflux 支持中心</h1>
+  <p class="meta">运营方：Sylvode LLC · 支持语言：中文与英文</p>
+
+  <p>这里汇总了 Ramflux（iOS、Android、macOS、Windows、Linux 与自托管节点）的文档入口、账户管理指南、问题反馈渠道与安全披露方式。</p>
+
+  <h2>1. 常用指南</h2>
+  <div class="grid">
+    <a class="card" href="/docs/zh/guide/getting-started.html">
+      <strong>快速开始</strong>
+      <span>首次运行、创建账户、固定归属节点并发送第一条消息。</span>
+    </a>
+    <a class="card" href="/docs/zh/concepts/identity-and-devices.html">
+      <strong>设备关联与身份</strong>
+      <span>主手机设备、配对副设备、核对安全码与吊销已关联设备。</span>
+    </a>
+    <a class="card" href="/docs/zh/concepts/local-first-storage.html">
+      <strong>备份与恢复</strong>
+      <span>本地加密存储、导出加密备份，以及使用 24 词恢复短语恢复账户。</span>
+    </a>
+    <a class="card" href="/zh/account-deletion.html">
+      <strong>账户删除</strong>
+      <span>仅限移动端的永久删号步骤、桌面端解绑边界，以及删除与保留数据清单。</span>
+    </a>
+    <a class="card" href="/docs/zh/guide/self-hosting.html">
+      <strong>自托管节点</strong>
+      <span>运行你自己的 Ramflux 节点、托管记录轮换与联邦配置。</span>
+    </a>
+    <a class="card" href="/docs/zh/clients/index.html">
+      <strong>客户端与平台</strong>
+      <span>iOS、Android、桌面端、CLI 与 TUI 客户端的状态与说明。</span>
+    </a>
+  </div>
+
+  <h2>2. 政策与法务文档</h2>
+  <ul>
+    <li><a href="/zh/privacy.html">隐私政策</a>——数据控制者、零知识边界、GDPR / UK GDPR 处理合法性依据、国际传输与用户权利。</li>
+    <li><a href="/zh/terms.html">使用条款与社区安全</a>——可接受使用规范、零容忍 UGC 政策、用户拉黑/群控工具以及欧盟 DSA 举报与申诉渠道。</li>
+    <li><a href="/zh/account-deletion.html">账户删除指南</a>——App Store 与 Google Play 账户删除说明及邮箱兜底方式。</li>
+  </ul>
+
+  <h2>3. 联系支持与问题反馈</h2>
+  <ul>
+    <li><strong>一般支持、账户、隐私与欧盟 DSA 联系邮箱：</strong><a href="mailto:info@sylvode.org">info@sylvode.org</a>（支持中文与英文）。</li>
+    <li><strong>开源代码与缺陷反馈：</strong><a href="https://github.com/ramfluxhq" rel="noopener">github.com/ramfluxhq</a>（内核 issue 列表：<a href="https://github.com/ramfluxhq/ramflux/issues" rel="noopener">ramflux/issues</a>）。</li>
+  </ul>
+  <p><strong>关于恢复短语遗失的说明：</strong>Ramflux 采用端到端加密，私钥仅保存在你的设备上。如果所有设备与 24 词恢复短语同时丢失，Sylvode LLC 无法重置密码、解密消息或恢复你的账户。</p>
+
+  <h2 id="security">4. 安全与漏洞报告</h2>
+  <p><strong>请勿为安全漏洞提交公开的 GitHub issue。</strong>请通过以下任一私密渠道报告安全问题：</p>
+  <ul>
+    <li><strong>GitHub 安全公告（首选）：</strong><a href="https://github.com/ramfluxhq/ramflux/security/advisories/new" rel="noopener">在 GitHub 上私密报告漏洞</a>。</li>
+    <li><strong>安全邮箱：</strong><a href="mailto:soc@sylvode.org">soc@sylvode.org</a>。</li>
+    <li><strong>RFC 9116 安全联系文件：</strong><a href="/.well-known/security.txt">/.well-known/security.txt</a>。</li>
+    <li><strong>完整协调披露说明：</strong><a href="/docs/zh/security/index.html">报告安全漏洞</a>（承诺 72 小时内确认收到）。</li>
+  </ul>
+</main>
+
+<footer><div class="wrap">
+  <div>© 2026 Sylvode LLC。Ramflux 名称与标志是 Sylvode LLC 的商标。</div>
+  <div class="foot-links">
+    <a href="/zh/">首页</a>
+    <a href="/zh/privacy.html">隐私</a>
+    <a href="/zh/terms.html">条款</a>
+    <a href="/zh/account-deletion.html">账户删除</a>
+    <a href="/zh/support.html">支持</a>
+    <a href="/docs/zh/">文档</a>
+  </div>
+</div></footer>
+</body>
+</html>

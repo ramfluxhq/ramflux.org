@@ -24,4 +24,40 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ramflux.org/privacy.html"/>
   </url>
+  <url>
+    <loc>https://ramflux.org/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ramflux.org/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ramflux.org/terms.html"/>
+  </url>
+  <url>
+    <loc>https://ramflux.org/zh/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ramflux.org/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ramflux.org/terms.html"/>
+  </url>
+  <url>
+    <loc>https://ramflux.org/account-deletion.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ramflux.org/account-deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/account-deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ramflux.org/account-deletion.html"/>
+  </url>
+  <url>
+    <loc>https://ramflux.org/zh/account-deletion.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ramflux.org/account-deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/account-deletion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ramflux.org/account-deletion.html"/>
+  </url>
+  <url>
+    <loc>https://ramflux.org/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ramflux.org/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ramflux.org/support.html"/>
+  </url>
+  <url>
+    <loc>https://ramflux.org/zh/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ramflux.org/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ramflux.org/support.html"/>
+  </url>
 </urlset>

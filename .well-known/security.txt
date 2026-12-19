@@ -2,7 +2,7 @@
 # Canonical hosted location: https://ramflux.org/.well-known/security.txt
 
 Contact: mailto:soc@sylvode.org
-Expires: 2027-07-01T00:00:00.000Z
+Expires: 2027-12-19T00:00:00Z
 Preferred-Languages: en, zh
 Canonical: https://ramflux.org/.well-known/security.txt
-Policy: https://github.com/ramfluxhq/ramflux/blob/main/SECURITY.md
+Policy: https://ramflux.org/support.html#security

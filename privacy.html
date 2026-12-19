@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Ramflux</title>
-<meta name="description" content="Ramflux Privacy Policy. Operator: Sylvode LLC.">
+<meta name="description" content="Ramflux Privacy Policy covering zero-knowledge encryption, EU GDPR, UK GDPR, CCPA/CPRA, lawful bases, international transfers, retention, and user rights. Operator: Sylvode LLC.">
 <link rel="canonical" href="https://ramflux.org/privacy.html">
 <link rel="alternate" hreflang="en" href="https://ramflux.org/privacy.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://ramflux.org/zh/privacy.html">
@@ -23,75 +23,169 @@ try{var t=localStorage.getItem('rf-theme');if(t==='light'||t==='dark')document.d
 body{margin:0;background:var(--page);color:var(--text);font:400 1.0625rem/1.7 system-ui,-apple-system,'Segoe UI','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:underline;text-decoration-color:var(--strong);text-underline-offset:3px}
 a:hover{text-decoration-color:var(--text)}
-.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
 header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 16px;min-height:64px;padding-top:10px;padding-bottom:10px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em;text-decoration:none}
 .brand img{display:block;border-radius:7px}
-nav{display:flex;gap:20px;font-size:.9375rem}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.9375rem}
 nav a{text-decoration:none;color:var(--text2)}
-nav a:hover{color:var(--text)}
-main{padding:64px 0 72px}
+nav a:hover,nav a[aria-current="page"]{color:var(--text)}
+main{padding:56px 0 72px}
 .eyebrow{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);margin:0 0 16px}
 h1{font-size:clamp(2rem,5vw,2.75rem);font-weight:650;line-height:1.08;letter-spacing:-.03em;margin:0 0 12px}
-.meta{color:var(--text2);font-size:.9375rem;margin:0 0 36px}
-h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.meta{color:var(--text2);font-size:.9375rem;margin:0 0 32px}
+h2{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;margin:40px 0 12px;padding-top:28px;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;font-weight:600;margin:24px 0 8px}
+p{margin:0 0 14px}
 ul{padding-left:20px;margin:8px 0 16px}
 li{margin:6px 0}
-code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.9em}
+code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.88em}
+.callout{background:var(--alt);border:1px solid var(--line);border-left:3px solid var(--strong);border-radius:6px;padding:16px 18px;margin:20px 0 24px;font-size:.95rem}
+.callout p:last-child{margin-bottom:0}
+.table-wrap{overflow-x:auto;margin:16px 0 20px}
+table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.55}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text2);background:var(--alt);border-top:1px solid var(--line)}
 footer{border-top:1px solid var(--line);background:var(--alt);color:var(--text2);font-size:.875rem;padding:28px 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}
+.foot-links a{text-decoration:none;color:var(--text2)}
+.foot-links a:hover{color:var(--text);text-decoration:underline}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <a class="brand" href="/"><img src="/assets/logo-mark.svg" width="28" height="28" alt=""><span>Ramflux</span></a>
-  <nav aria-label="Primary"><a href="/">Home</a><a href="/docs/privacy.html">Docs</a><a href="/zh/privacy.html" lang="zh-CN" hreflang="zh-Hans">中文</a></nav>
+  <nav aria-label="Primary">
+    <a href="/">Home</a>
+    <a href="/docs/privacy.html">Docs</a>
+    <a href="/privacy.html" aria-current="page">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/account-deletion.html">Account Deletion</a>
+    <a href="/support.html">Support</a>
+    <a href="/zh/privacy.html" lang="zh-CN" hreflang="zh-Hans">中文</a>
+  </nav>
 </div></header>
 
 <main class="wrap">
   <p class="eyebrow">Sylvode LLC · privacy policy</p>
   <h1>Ramflux Privacy Policy</h1>
-  <p class="meta">Effective date: December 10, 2026 · Last updated: December 18, 2026 · Operator: Sylvode LLC</p>
+  <p class="meta">Effective date: December 10, 2026 · Last updated: December 19, 2026 · Operator: Sylvode LLC</p>
 
-  <p>Ramflux is open-source, end-to-end encrypted messaging software that you can host yourself, developed by <strong>Sylvode LLC</strong>. It is designed to collect as little as possible: your private keys, decrypted messages, contacts and call media stay on your devices. This policy covers the Ramflux apps and the services Sylvode LLC operates for them. A node run by someone else is the responsibility of its operator.</p>
+  <p>Ramflux is open-source, end-to-end encrypted messaging software that you can host yourself, developed by <strong>Sylvode LLC</strong>. It is designed around data minimization and zero-knowledge content delivery: your private keys, decrypted messages, contacts, and call media stay on your devices.</p>
 
-  <h2>1. Information we do not collect</h2>
+  <h2>1. Data controller and scope</h2>
+  <p>For the purposes of the EU General Data Protection Regulation (GDPR Art. 13(1)(a)–(b)), the UK GDPR, and other applicable privacy laws, the data controller for official Ramflux applications and Sylvode-operated services (<code>ramflux.org</code>, <code>node.ramflux.org</code>, and <code>central.ramflux.org</code>) is:</p>
   <ul>
-    <li>Creating a Ramflux account does not require a phone number, a government ID or an email address.</li>
-    <li>The apps contain no advertising SDKs, behavioural analytics or cross-app tracking, send no crash reports and do not check for updates.</li>
-    <li>Nodes and the push wake service cannot read message text, attachments, voice or video call media, or contact lists. Messages and calls are end-to-end encrypted before they leave your device.</li>
+    <li><strong>Data Controller:</strong> Sylvode LLC</li>
+    <li><strong>Privacy, GDPR &amp; EU DSA Inquiries:</strong> <a href="mailto:info@sylvode.org">info@sylvode.org</a></li>
+    <li><strong>Security &amp; Vulnerability Reports:</strong> <a href="mailto:soc@sylvode.org">soc@sylvode.org</a></li>
+  </ul>
+  <p><strong>Self-hosting and third-party nodes.</strong> Ramflux allows you to connect to any self-hosted or third-party Ramflux node instead of Sylvode LLC’s official node. When you connect to a node operated by someone else, that node’s operator—not Sylvode LLC—is the independent data controller for relay, routing, and directory data processed by that node.</p>
+
+  <h2>2. Minimum age requirement</h2>
+  <p>Ramflux is not directed to children. To use Ramflux and Sylvode-operated services, you must be at least <strong>16 years old</strong> if you live in the European Economic Area (EEA) or the United Kingdom (or at least the applicable digital consent age in your EU member state if lower, never below 13), and at least <strong>13 years old</strong> elsewhere (including under US COPPA). We do not knowingly collect personal data from children below these ages.</p>
+
+  <h2>3. Information we do not collect</h2>
+  <ul>
+    <li><strong>No personal registration identifiers.</strong> Creating a Ramflux account does not require a phone number, email address, legal name, or government ID.</li>
+    <li><strong>No advertising, analytics, or profiling.</strong> Ramflux apps contain zero advertising SDKs, zero behavioral analytics, zero cross-app tracking, send no crash reports, and do not phone home to check for updates. We do not conduct automated decision-making or profiling producing legal or similarly significant effects (GDPR Art. 22).</li>
+    <li><strong>No selling or sharing of personal data.</strong> Sylvode LLC does not sell, rent, or share personal data for cross-context behavioral advertising (including as defined under the California Consumer Privacy Act / CPRA).</li>
+    <li><strong>Zero access to message or call content.</strong> Nodes and the push wake service cannot read message text, attachments, voice or video call media, or contact lists. All messages, files, and calls are end-to-end encrypted on your device before transmission.</li>
   </ul>
 
-  <h2>2. Technical data processed for delivery</h2>
+  <h2>4. Technical data processed and lawful bases (GDPR Art. 6(1))</h2>
+  <p>When you use services operated by Sylvode LLC, only the minimum technical data needed to operate those services is processed, under the following lawful bases:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Processing activity &amp; technical data</th>
+          <th>Purpose</th>
+          <th>GDPR lawful basis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>End-to-end encrypted message relay &amp; connection metadata</strong><br>Ephemeral IP/TLS routing metadata, temporary opaque encrypted envelopes, timing/size metadata, and public identity records (signed device lists, public keys, revocations).</td>
+          <td>Route and deliver end-to-end encrypted messages and calls between devices on <code>node.ramflux.org</code>.</td>
+          <td><strong>Performance of a contract</strong> (Art. 6(1)(b)) — strictly necessary to deliver messages and calls you request.</td>
+        </tr>
+        <tr>
+          <td><strong>Optional push wake notifications</strong><br>Apple (APNs) or Google (FCM) sealed push route tokens on iOS and Android.</td>
+          <td>Wake the mobile app when new encrypted envelopes arrive. Zero message plaintext, sender names, or account identifiers are sent to the central push service. Strictly opt-in (gated on OS notification permission), never bundled with account creation, and withdrawable at any time by disabling notifications or unlinking/deleting your account.</td>
+          <td><strong>Explicit consent</strong> (Art. 6(1)(a)).</td>
+        </tr>
+        <tr>
+          <td><strong>Optional public username directory</strong><br>Chosen public username and its cryptographic binding to your public identity and home node on <code>central.ramflux.org</code>.</td>
+          <td>Allow others to look you up by username. Entirely optional; you can use Ramflux without registering a username and can release it at any time.</td>
+          <td><strong>Performance of a contract &amp; explicit consent</strong> (Art. 6(1)(b) &amp; Art. 6(1)(a)).</td>
+        </tr>
+        <tr>
+          <td><strong>Post-deletion anti-resurrection tombstone &amp; username cooldown</strong><br>Anonymous cryptographic tombstone hash (<code>account_anchor</code>, zero plaintext PII) and a 30-day default cooldown hold on a deleted username.</td>
+          <td>Prevent identity-anchor resurrection attacks and immediate username impersonation or phishing after account deletion.</td>
+          <td><strong>Legitimate interests</strong> (Art. 6(1)(f)) — security and abuse prevention while holding zero plaintext PII.</td>
+        </tr>
+        <tr>
+          <td><strong>Post-deletion 24-hour push route purge fence</strong><br>Temporary anonymous route fence lasting 24 hours after deletion.</td>
+          <td>Prevent delayed in-flight ghost push wake notifications to a deleted account.</td>
+          <td><strong>Legitimate interests &amp; contract</strong> (Art. 6(1)(f) &amp; Art. 6(1)(b)).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
   <ul>
-    <li><strong>Nodes.</strong> The apps come with an optional official node, <code>node.ramflux.org</code>, operated by Sylvode LLC; you can use a self-hosted node instead. A node queues end-to-end encrypted envelopes until your contacts’ devices fetch them. To route them it processes account and device identifiers, delivery targets, timing, sizes and connection data such as IP addresses. It also stores the public part of your identity: signed device lists, public keys and revocations.</li>
-    <li><strong>Push wake notifications (optional).</strong> On iOS and Android, if you turn notifications on, your device registers an Apple (APNs) or Google (FCM) push token so the app can be woken when new encrypted envelopes arrive. A wake carries an opaque signal only, never message text, sender names or attachments.</li>
-    <li><strong>Username directory (optional).</strong> If you register a public username, the username and its cryptographic binding to your public identity and home node are published in the directory, by default <code>central.ramflux.org</code>, operated by Sylvode LLC, so others can look you up.</li>
-    <li><strong>Device permissions.</strong> Camera, microphone, photo library and notification permissions are requested only when you use the feature that needs them, such as scanning a QR code, placing a one-to-one voice or video call, or saving media.</li>
+    <li><strong>Device permissions.</strong> Camera, microphone, photo library, and notification permissions are requested only when you actively use the feature that needs them (such as scanning a QR code, placing a one-to-one voice or video call, saving media, or opting in to wake notifications).</li>
+    <li><strong>Third-party processors.</strong> Push wake tokens are passed only to Apple (APNs) or Google (FCM) when you enable mobile notifications. Turning notifications off or unlinking/deleting your account clears the registration.</li>
+    <li><strong>This website.</strong> Pages on <code>ramflux.org</code> load zero third-party scripts, fonts, trackers, or analytics. Theme preference, language choice, and local docs search state remain in your browser’s local storage.</li>
   </ul>
 
-  <h2>3. Sharing and retention</h2>
+  <h2>5. International data transfers (GDPR Chapter V)</h2>
+  <p>Sylvode LLC operates public infrastructure—including <code>node.ramflux.org</code> and <code>central.ramflux.org</code>—that may be located outside the European Economic Area (EEA) or the United Kingdom, such as in the United States or the United Kingdom. End-to-end encryption is applied on your device before data leaves it, only minimal delivery metadata is processed, and international transfers rely on appropriate contractual and technical safeguards under GDPR Chapter V. If you require strict local data residency, you may connect Ramflux to a self-hosted node in your own jurisdiction.</p>
+
+  <h2>6. Data retention and account deletion (GDPR Art. 5(1)(e), Art. 17)</h2>
   <ul>
-    <li>We do not sell, rent or share user data with advertisers or data brokers.</li>
-    <li>Push tokens are passed only to Apple (APNs) or Google (FCM) to deliver wakes. Turning notifications off clears the registration.</li>
-    <li>Queued encrypted envelopes expire after delivery or when their retention period ends.</li>
+    <li><strong>Queued encrypted envelopes</strong> expire automatically after delivery or when their short relay TTL ends.</li>
+    <li><strong>Push wake tokens</strong> are purged immediately when you disable notifications, unlink a device, or delete your account (backed by a 24-hour anonymous route fence against delayed wakes).</li>
+    <li><strong>Local device data</strong> (encrypted SQLCipher database, keys, message history) can be removed from any device inside the app at any time.</li>
+    <li><strong>Permanent account deletion.</strong> Complete details on mobile-only self-service permanent account deletion, desktop/web device unlinking, data erased immediately, and minimal non-PII security safeguards are published in the <a href="/account-deletion.html">Account Deletion Guide</a>.</li>
   </ul>
 
-  <h2>4. Your controls and account deletion</h2>
-  <ul>
-    <li>You can remove your account, its keys and its message history from a device inside the Ramflux app at any time.</li>
-    <li>You can revoke linked devices and release a username. Moving an account to another node, including one you host yourself, is not available yet.</li>
-    <li>The apps do not yet offer a self-service way to delete an account and its public records from a node. This is planned before the apps are released in app stores. Until then, to have an account deleted from services operated by Sylvode LLC, or for any other privacy request, email <a href="mailto:info@sylvode.org">info@sylvode.org</a>.</li>
-  </ul>
+  <div class="callout">
+    <p><strong>Production rollout note:</strong> Mobile self-service permanent account deletion is implemented in pre-release iOS and Android builds and development node/directory services, and will activate on Sylvode LLC production services upon public mobile app launch. Until that production rollout is live—and permanently as a fallback if you cannot access a mobile device—you may request account deletion from Sylvode-operated services by emailing <a href="mailto:info@sylvode.org">info@sylvode.org</a>.</p>
+  </div>
 
-  <h2>5. Contact</h2>
+  <h2>7. Your privacy rights (GDPR, UK GDPR &amp; global laws)</h2>
+  <p>Depending on your location—including under GDPR Arts. 15–22, UK GDPR, and applicable US state or global privacy laws—you have the right to:</p>
+  <ul>
+    <li><strong>Access and rectification</strong> of personal data we hold about you;</li>
+    <li><strong>Erasure</strong> (“right to be forgotten”);</li>
+    <li><strong>Restriction of processing</strong> and <strong>objection</strong> to processing based on legitimate interests;</li>
+    <li><strong>Data portability</strong>, including exporting encrypted local backups directly from your Ramflux client;</li>
+    <li><strong>Withdraw consent</strong> at any time (for example, disabling push notifications or releasing a public username) without affecting the lawfulness of prior processing;</li>
+    <li><strong>Lodge a complaint with a supervisory authority</strong> in your EU/EEA member state of residence, place of work, or place of alleged infringement (or with the UK Information Commissioner’s Office if you are in the UK).</li>
+  </ul>
+  <p><strong>Zero-knowledge verification note.</strong> Because Sylvode LLC does not collect names, email addresses, or phone numbers and cannot decrypt user content, account-level erasure is performed cryptographically inside the mobile app once active in production. Requests emailed to <a href="mailto:info@sylvode.org">info@sylvode.org</a> are fulfilled to the extent account ownership or service records can be verified for Sylvode-operated services. For third-party or self-hosted nodes, contact that node’s operator directly.</p>
+
+  <h2>8. Contact and related documents</h2>
   <p>Operator: <strong>Sylvode LLC</strong><br>
-  General and privacy inquiries: <a href="mailto:info@sylvode.org">info@sylvode.org</a><br>
-  Security reports: <a href="mailto:soc@sylvode.org">soc@sylvode.org</a><br>
-  Website: <a href="https://ramflux.org/">ramflux.org</a> · <a href="https://sylvode.org">sylvode.org</a></p>
-  <p>A technical description of what each part of Ramflux handles is in the <a href="/docs/privacy.html">documentation</a>.</p>
+  Privacy, GDPR, EU DSA &amp; general inquiries: <a href="mailto:info@sylvode.org">info@sylvode.org</a><br>
+  Security &amp; vulnerability reports: <a href="mailto:soc@sylvode.org">soc@sylvode.org</a><br>
+  Related pages: <a href="/account-deletion.html">Account Deletion</a> · <a href="/terms.html">Terms of Use</a> · <a href="/support.html">Support</a> · <a href="/docs/privacy.html">Technical Privacy Documentation</a></p>
 </main>
 
-<footer><div class="wrap">© 2026 Sylvode LLC. Ramflux name and logo are trademarks of Sylvode LLC.</div></footer>
+<footer><div class="wrap">
+  <div>© 2026 Sylvode LLC. Ramflux name and logo are trademarks of Sylvode LLC.</div>
+  <div class="foot-links">
+    <a href="/">Home</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/account-deletion.html">Account Deletion</a>
+    <a href="/support.html">Support</a>
+    <a href="/docs/privacy.html">Docs</a>
+  </div>
+</div></footer>
 </body>
 </html>
